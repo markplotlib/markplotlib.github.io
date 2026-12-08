@@ -10,7 +10,7 @@ locale                   : "en-US"
 title                    : "Mark Chesney"
 title_separator          : "-"
 name                     : &name "Mark Chesney"
-description              : &description "Data Science Solutions"
+description              : &description "Geospatial ML & Spatial Data Engineering"
 url                      : https://markplotlib.github.io
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "markplotlib.github.io"
@@ -73,7 +73,7 @@ social:
 
 # Analytics
 analytics:
-  provider               :  "google-universal" # false (default), "google", "google-universal", "custom"
+  provider               :  false # (default), "google", "google-universal", "custom"
   google:
     tracking_id          :
 
@@ -81,10 +81,10 @@ analytics:
 # Site Author
 author:
   name             : "Mark Chesney"
-  avatar           : "profile.png"
-  bio              : "Data Science Engineer"
-  location         : "Seattle, WA"
-  employer         : "Dentsu International"
+  avatar           : "profile_2024.jpg"
+  bio              : "Geospatial ML & Data Engineer"
+  location         : "Everett/Seattle, WA"
+  # employer         : "Dentsu International"
   # pubmed           : "https://www.ncbi.nlm.nih.gov/pubmed/?term=john+snow"
   # googlescholar    : "http://yourfullgooglescholarurl.com"
   email            : "mark.chesney@gmail.com"
@@ -94,7 +94,7 @@ author:
   linkedin         : "https://www.linkedin.com/in/mark-chesney/"
   # orcid            : "http://orcid.org/yourorcidurl"
   stackoverflow    : # http://stackoverflow.com/users/123456/username
-  twitter          : "mchez808"
+  # twitter          : "mchez808"
   youtube          :
   wikipedia        :
 
